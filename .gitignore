@@ -10,10 +10,7 @@ artifacts/
 /docs/
 /.impeccable/
 /output/
-/AGENT.md
-/DESIGN.md
-/PRODUCT.md
-/PROMPT_INIZIALE.md
+/AGENTS.md
 /.fiveserverrc
 /scripts/prepare-images.py
 /scripts/verify-anchors.mjs
